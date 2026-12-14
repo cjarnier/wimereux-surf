@@ -1,24 +1,16 @@
 {
  "annonces": {
-  "calais|surf|2026-12-12": {
-   "note": 3.12,
-   "debut": "2026-12-12T13:00:00"
-  },
   "wimereux|chantier|2026-12-14": {
    "note": 2.38,
    "debut": "2026-12-14T15:00:00"
   },
-  "wimereux|surf|2026-12-15": {
-   "note": 3.17,
-   "debut": "2026-12-15T16:00:00"
-  },
-  "wimereux|surf|2026-12-16": {
-   "note": 3.02,
-   "debut": "2026-12-16T16:00:00"
-  },
   "wimereux|chantier|2026-12-15": {
    "note": 2.32,
    "debut": "2026-12-15T14:00:00"
+  },
+  "wimereux|surf|2026-12-17": {
+   "note": 3.2,
+   "debut": "2026-12-17T09:00:00"
   }
  },
  "immediats": [],
