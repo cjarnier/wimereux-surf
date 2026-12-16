@@ -1,12 +1,20 @@
 {
  "annonces": {
-  "wimereux|chantier|2026-12-14": {
-   "note": 2.38,
-   "debut": "2026-12-14T15:00:00"
-  },
   "wimereux|chantier|2026-12-15": {
    "note": 2.32,
    "debut": "2026-12-15T14:00:00"
+  },
+  "wimereux|surf|2026-12-18": {
+   "note": 3.0,
+   "debut": "2026-12-18T16:00:00"
+  },
+  "wimereux|chantier|2026-12-16": {
+   "note": 2.44,
+   "debut": "2026-12-16T14:00:00"
+  },
+  "wimereux|chantier|2026-12-19": {
+   "note": 2.41,
+   "debut": "2026-12-19T12:00:00"
   }
  },
  "immediats": [],
