@@ -1,9 +1,5 @@
 {
  "annonces": {
-  "calais|chantier|2026-12-22": {
-   "note": 2.41,
-   "debut": "2026-12-22T09:00:00"
-  },
   "wimereux|chantier|2026-12-23": {
    "note": 2.41,
    "debut": "2026-12-23T11:00:00"
@@ -19,6 +15,10 @@
   "wimereux|chantier|2026-12-26": {
    "note": 2.33,
    "debut": "2026-12-26T15:00:00"
+  },
+  "wimereux|surf|2026-12-27": {
+   "note": 3.02,
+   "debut": "2026-12-27T14:00:00"
   }
  },
  "immediats": [],
