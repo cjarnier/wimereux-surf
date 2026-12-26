@@ -4,10 +4,6 @@
    "note": 2.46,
    "debut": "2026-12-25T11:00:00"
   },
-  "wimereux|chantier|2026-12-24": {
-   "note": 2.42,
-   "debut": "2026-12-24T12:00:00"
-  },
   "wimereux|chantier|2026-12-26": {
    "note": 2.33,
    "debut": "2026-12-26T15:00:00"
@@ -19,6 +15,10 @@
   "wimereux|chantier|2026-12-27": {
    "note": 2.45,
    "debut": "2026-12-27T09:00:00"
+  },
+  "wimereux|chantier|2026-12-29": {
+   "note": 2.47,
+   "debut": "2026-12-29T16:00:00"
   }
  },
  "immediats": [],
