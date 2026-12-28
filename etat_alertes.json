@@ -16,9 +16,13 @@
    "note": 3.04,
    "debut": "2026-12-30T09:00:00"
   },
-  "wimereux|chantier|2026-12-31": {
-   "note": 2.93,
-   "debut": "2026-12-31T09:00:00"
+  "wimereux|surf|2026-12-31": {
+   "note": 3.03,
+   "debut": "2026-12-31T16:00:00"
+  },
+  "wimereux|chantier|2026-12-30": {
+   "note": 2.82,
+   "debut": "2026-12-30T09:00:00"
   }
  },
  "immediats": [],
