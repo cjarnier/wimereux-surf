@@ -20,17 +20,9 @@
    "note": 2.85,
    "debut": "2026-12-31T16:00:00"
   },
-  "wimereux|surf|2027-01-02": {
-   "note": 3.16,
-   "debut": "2027-01-02T09:00:00"
-  },
   "wimereux|chantier|2027-01-01": {
    "note": 2.53,
    "debut": "2027-01-01T15:00:00"
-  },
-  "calais|chantier|2027-01-01": {
-   "note": 2.52,
-   "debut": "2027-01-01T16:00:00"
   }
  },
  "immediats": [],
